@@ -1,0 +1,9 @@
+program
+begin
+
+    int X = -3465;
+
+    if X < -82345 write YES;
+    else write NO;
+end
+

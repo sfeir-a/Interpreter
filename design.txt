@@ -1,0 +1,18 @@
+Design detail:
+
+Tokenizer.py is a tokenizer that take an input of a text file, goes line by line, and converts each token
+into a numeric value. The design is started with dicts or maps that contain each special character and reserved word
+that relate to a numeric value, as well as integer tokens and such. From there, the tokenize_line method will read in
+a non-empty line from the input file, and tokenize it. The rest of the program are the methods needed by the parser as 
+mentioned in the assignment details and the main, which handles invalid tokens. 
+
+Known bugs: 
+
+As of now, the only bug I have seen is when an invalid token appears, it identifies the invalid token as the invalid token,
+as well as every other token onwards. This however, should have no effect on the ouput.
+
+How this program was tested:
+
+I tested my tokenizer.py using test_methods.py. The test file contains unit tests for each individual method and handles
+various cases. It was set up using methods that allow for the creation of temporary files that contain specific text in 
+different test cases. Those temporary files are then destroyed.
